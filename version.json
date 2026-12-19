@@ -1,8 +1,8 @@
 {
-  "version": "3.0.0",
-  "download_url": "https://github.com/hierphnt/bitprinter/releases/download/v3.0.0/update.zip",
-  "sha256": "3e71e2dc7da9c4a4f396328aa8299664310c3d77f9a8a88f06792fb5f48cd9dd",
-  "notes_uk": "v3.0.0: одне вікно, автоперехід на вхід (Microsoft / телефон), drag-and-drop конструктор друку та 9-крокове навчання",
-  "notes_en": "v3.0.0: single-window mode, guided sign-in (Microsoft / phone), drag-and-drop print builder, and 9-step walkthrough",
-  "published_at": "2026-12-19T03:25:27Z"
+  "version": "3.0.1",
+  "download_url": "https://github.com/hierphnt/bitprinter/releases/download/v3.0.1/update.zip",
+  "sha256": "abe69eceb2bba2233da6ed584aa47194cb812afa9e81fb819a3d0abfb5181654",
+  "notes_uk": "v3.0.1: виправлено автовхід (ізоляція кук CAP від порталу, захоплення фільтра магазину та уточнення про нове вікно Edge)",
+  "notes_en": "v3.0.1: fixed auto sign-in (CAP cookie isolation from portal, reliable store filter capture, and NEW Edge window instruction)",
+  "published_at": "2026-12-19T10:47:29Z"
 }
