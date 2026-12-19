@@ -1,8 +1,8 @@
 {
-  "version": "3.0.2",
-  "download_url": "https://github.com/hierphnt/bitprinter/releases/download/v3.0.2/update.zip",
-  "sha256": "cdbcdf9defeb2695fb73ed3ae374913b6e02b7d0f20f9baa8cc35dd0359f875d",
-  "notes_uk": "v3.0.2: один файл запуску (Запуск.bat) та назва роздруківка.xlsx",
-  "notes_en": "v3.0.2: single launcher (Запуск.bat) and роздруківка.xlsx",
-  "published_at": "2026-12-19T11:50:11Z"
+  "version": "3.0.3",
+  "download_url": "https://github.com/hierphnt/bitprinter/releases/download/v3.0.3/update.zip",
+  "sha256": "82fe1820fdc5e4e81a04abae1e9184041a4616fd8d4f9f1ce98e5df49500978f",
+  "notes_uk": "v3.0.3: Швидший запуск і захист від дублів",
+  "notes_en": "v3.0.3: Faster startup and duplicate guard",
+  "published_at": "2026-12-19T12:10:21Z"
 }
