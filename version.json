@@ -1,0 +1,8 @@
+{
+  "version": "3.0.0",
+  "download_url": "https://github.com/hierphnt/bitprinter/releases/download/v3.0.0/update.zip",
+  "sha256": "3e71e2dc7da9c4a4f396328aa8299664310c3d77f9a8a88f06792fb5f48cd9dd",
+  "notes_uk": "v3.0.0: одне вікно, автоперехід на вхід (Microsoft / телефон), drag-and-drop конструктор друку та 9-крокове навчання",
+  "notes_en": "v3.0.0: single-window mode, guided sign-in (Microsoft / phone), drag-and-drop print builder, and 9-step walkthrough",
+  "published_at": "2026-12-19T03:25:27Z"
+}
